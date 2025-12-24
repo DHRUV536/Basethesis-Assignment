@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Attention Score (Full Feature Extraction)</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      line-height: 1.6;
+      padding: 40px;
+      max-width: 800px;
+      margin: auto;
+    }
+    #score {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      background: #111;
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 6px;
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+
+<div id="score">Attention: 100</div>
+
+<h1>Understanding Attention in Digital Experiences</h1>
+
+<script>
+/* ===============================
+   RAW BUFFERS (5s WINDOW)
+================================ */
+let scrollDeltas = [];
+let scrollTimestamps = [];
+
+let mouseMoves = [];
+let lastScrollY = window.scrollY;
+let lastMouseX = null;
+let lastMouseY = null;
+let lastMouseTime = Date.now();
+
+/* ===============================
+   EVENT CAPTURE
+================================ */
+window.addEventListener("scroll", () => {
+  const now = Date.now();
+  const dy = Math.abs(window.scrollY - lastScrollY);
+  scrollDeltas.push(dy);
+  scrollTimestamps.push(now);
+  lastScrollY = window.scrollY;
+});
+
+document.addEventListener("mousemove", (e) => {
+  const now = Date.now();
+  if (lastMouseX !== null) {
+    const dx = e.clientX - lastMouseX;
+    const dy = e.clientY - lastMouseY;
+    const dist = Math.sqrt(dx * dx + dy * dy);
+    const dt = now - lastMouseTime;
+
+    mouseMoves.push({ dist, dt });
+  }
+  lastMouseX = e.clientX;
+  lastMouseY = e.clientY;
+  lastMouseTime = now;
+});
+
+/* ===============================
+   FEATURE COMPUTATION
+================================ */
+function computeFeatures() {
+  /* ---- Scroll features ---- */
+  const totalScrollDistance = scrollDeltas.reduce((a, b) => a + b, 0);
+  const scrollEventCount = scrollDeltas.length;
+
+  const scrollVelocity =
+    scrollTimestamps.length > 1
+      ? totalScrollDistance /
+        ((scrollTimestamps[scrollTimestamps.length - 1] -
+          scrollTimestamps[0]) /
+          1000)
+      : 0;
+
+  const scrollBurstiness =
+    scrollDeltas.filter(d => d > 150).length; // large jumps
+
+  /* ---- Mouse features ---- */
+  let totalMouseDistance = 0;
+  let fastJitterCount = 0;
+  let idleMouseTime = 0;
+
+  mouseMoves.forEach(m => {
+    totalMouseDistance += m.dist;
+    if (m.dt < 30 && m.dist > 20) fastJitterCount++;
+    if (m.dt > 500) idleMouseTime += m.dt;
+  });
+
+  const avgMouseSpeed =
+    mouseMoves.length > 0
+      ? totalMouseDistance /
+        (mouseMoves.reduce((s, m) => s + m.dt, 0) / 1000)
+      : 0;
+
+  return {
+    totalScrollDistance,
+    scrollEventCount,
+    scrollVelocity,
+    scrollBurstiness,
+    totalMouseDistance,
+    avgMouseSpeed,
+    fastJitterCount,
+    idleMouseTime
+  };
+}
+
+/* ===============================
+   ATTENTION SCORING (HEURISTIC)
+================================ */
+function computeAttentionScore(features) {
+  let score = 100;
+
+  // Scroll based penalties
+  if (features.scrollVelocity > 800) score -= 20;
+  if (features.scrollVelocity > 1500) score -= 40;
+
+  if (features.totalScrollDistance > 2000) score -= 20;
+  if (features.totalScrollDistance > 4000) score -= 40;
+
+  if (features.scrollBurstiness > 5) score -= 15;
+
+  // Mouse based penalties
+  if (features.avgMouseSpeed > 1200) score -= 20;
+  if (features.totalMouseDistance > 3000) score -= 30;
+
+  if (features.fastJitterCount > 20) score -= 20;
+
+  // Reward calm reading behavior
+  if (
+    features.scrollVelocity < 300 &&
+    features.avgMouseSpeed < 400
+  ) {
+    score += 10;
+  }
+
+  return Math.max(0, Math.min(100, score));
+}
+
+/* ===============================
+   PERIODIC EVALUATION (5s)
+================================ */
+setInterval(() => {
+  const features = computeFeatures();
+  const score = computeAttentionScore(features);
+  document.getElementById("score").textContent = `Attention: ${score}`;
+
+  // Reset buffers
+  scrollDeltas = [];
+  scrollTimestamps = [];
+  mouseMoves = [];
+}, 2000);
+</script>
+
+<!-- ===============================
+     LONG FORM CONTENT (~10 pages)
+================================ -->
+<script>
+const text = `
+Attention is not binary. It rises and falls continuously based on perceived value.
+Users slow down when content resonates. They speed up when it does not.
+
+Scrolling behavior reveals intent. Long smooth scrolls often indicate searching.
+Short, controlled scrolls indicate reading. Cursor movement reflects cognitive state.
+
+A calm user moves deliberately. A distracted user jitters. These are measurable signals.
+
+Designing for attention means detecting decline early and responding with relevance,
+not interruption.
+
+This document intentionally continues to simulate extended reading behavior.
+`.repeat(35);
+
+document.body.insertAdjacentHTML(
+  "beforeend",
+  `<p>${text.replace(/\n/g, "</p><p>")}</p>`
+);
+</script>
+
+</body>
+</html>
