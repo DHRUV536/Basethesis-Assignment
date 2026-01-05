@@ -1,0 +1,1766 @@
+[
+  {
+    "timestamp": 1767649856451,
+    "features": {
+      "totalScrollDistance": 130,
+      "scrollEventCount": 12,
+      "scrollVelocity": 702.7027027027027,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 410.2152107734462,
+      "avgMouseSpeed": 1043.8046075660209,
+      "fastJitterCount": 8,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649858452,
+    "features": {
+      "totalScrollDistance": 508,
+      "scrollEventCount": 56,
+      "scrollVelocity": 256.1775088250126,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649860453,
+    "features": {
+      "totalScrollDistance": 608,
+      "scrollEventCount": 76,
+      "scrollVelocity": 306.60615229450326,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649862452,
+    "features": {
+      "totalScrollDistance": 1742,
+      "scrollEventCount": 111,
+      "scrollVelocity": 878.4669692385274,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767649864451,
+    "features": {
+      "totalScrollDistance": 762,
+      "scrollEventCount": 94,
+      "scrollVelocity": 384.2662632375189,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649866452,
+    "features": {
+      "totalScrollDistance": 427.5,
+      "scrollEventCount": 82,
+      "scrollVelocity": 259.0909090909091,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649868453,
+    "features": {
+      "totalScrollDistance": 885.5,
+      "scrollEventCount": 103,
+      "scrollVelocity": 491.94444444444446,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649870452,
+    "features": {
+      "totalScrollDistance": 526,
+      "scrollEventCount": 100,
+      "scrollVelocity": 265.1209677419355,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649872452,
+    "features": {
+      "totalScrollDistance": 770,
+      "scrollEventCount": 100,
+      "scrollVelocity": 388.30055471507814,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649874453,
+    "features": {
+      "totalScrollDistance": 1996,
+      "scrollEventCount": 44,
+      "scrollVelocity": 2661.3333333333335,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 40
+  },
+  {
+    "timestamp": 1767649876453,
+    "features": {
+      "totalScrollDistance": 1118,
+      "scrollEventCount": 70,
+      "scrollVelocity": 906.7315490673154,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 3,
+      "avgMouseSpeed": 0.1498800959232614,
+      "fastJitterCount": 0,
+      "idleMouseTime": 19990
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767649878452,
+    "features": {
+      "totalScrollDistance": 1369,
+      "scrollEventCount": 101,
+      "scrollVelocity": 690.3681290973273,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649880452,
+    "features": {
+      "totalScrollDistance": 2101.5,
+      "scrollEventCount": 77,
+      "scrollVelocity": 1059.7579425113463,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 1,
+      "avgMouseSpeed": 0.1950458357714063,
+      "fastJitterCount": 0,
+      "idleMouseTime": 5127
+    },
+    "attention_score": 60
+  },
+  {
+    "timestamp": 1767649882453,
+    "features": {
+      "totalScrollDistance": 1806,
+      "scrollEventCount": 64,
+      "scrollVelocity": 912.1212121212121,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 204.11554687616297,
+      "avgMouseSpeed": 135.53489168403917,
+      "fastJitterCount": 5,
+      "idleMouseTime": 1400
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767649884452,
+    "features": {
+      "totalScrollDistance": 2274,
+      "scrollEventCount": 110,
+      "scrollVelocity": 1173.9803820340733,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 60
+  },
+  {
+    "timestamp": 1767649886453,
+    "features": {
+      "totalScrollDistance": 3344,
+      "scrollEventCount": 93,
+      "scrollVelocity": 2108.448928121059,
+      "scrollBurstiness": 1,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 20
+  },
+  {
+    "timestamp": 1767649888452,
+    "features": {
+      "totalScrollDistance": 5040,
+      "scrollEventCount": 64,
+      "scrollVelocity": 2937.062937062937,
+      "scrollBurstiness": 13,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 0
+  },
+  {
+    "timestamp": 1767649890452,
+    "features": {
+      "totalScrollDistance": 4158,
+      "scrollEventCount": 73,
+      "scrollVelocity": 3456.359102244389,
+      "scrollBurstiness": 6,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 0
+  },
+  {
+    "timestamp": 1767649892452,
+    "features": {
+      "totalScrollDistance": 19.5,
+      "scrollEventCount": 4,
+      "scrollVelocity": 232.14285714285714,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 624.7146492634257,
+      "avgMouseSpeed": 58.74691078271823,
+      "fastJitterCount": 11,
+      "idleMouseTime": 10130
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649894453,
+    "features": {
+      "totalScrollDistance": 34,
+      "scrollEventCount": 11,
+      "scrollVelocity": 199.99999999999997,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 547.986946801828,
+      "avgMouseSpeed": 273.993473400914,
+      "fastJitterCount": 2,
+      "idleMouseTime": 742
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649896452,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 2078.880268199033,
+      "avgMouseSpeed": 1039.4401340995164,
+      "fastJitterCount": 44,
+      "idleMouseTime": 0
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767649898453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 1857.6979114790443,
+      "avgMouseSpeed": 928.8489557395221,
+      "fastJitterCount": 36,
+      "idleMouseTime": 0
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767649900453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 4591.051273540224,
+      "avgMouseSpeed": 2295.525636770112,
+      "fastJitterCount": 92,
+      "idleMouseTime": 0
+    },
+    "attention_score": 30
+  },
+  {
+    "timestamp": 1767649902452,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 8741.763490743298,
+      "avgMouseSpeed": 4370.881745371649,
+      "fastJitterCount": 85,
+      "idleMouseTime": 0
+    },
+    "attention_score": 30
+  },
+  {
+    "timestamp": 1767649904452,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 18125.5821231918,
+      "avgMouseSpeed": 9062.7910615959,
+      "fastJitterCount": 99,
+      "idleMouseTime": 0
+    },
+    "attention_score": 30
+  },
+  {
+    "timestamp": 1767649906452,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 15831.457691623653,
+      "avgMouseSpeed": 8795.254273124252,
+      "fastJitterCount": 99,
+      "idleMouseTime": 0
+    },
+    "attention_score": 30
+  },
+  {
+    "timestamp": 1767649908453,
+    "features": {
+      "totalScrollDistance": 505,
+      "scrollEventCount": 35,
+      "scrollVelocity": 890.6525573192241,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 2940.2034500141926,
+      "avgMouseSpeed": 1389.510137057747,
+      "fastJitterCount": 39,
+      "idleMouseTime": 1450
+    },
+    "attention_score": 40
+  },
+  {
+    "timestamp": 1767649910452,
+    "features": {
+      "totalScrollDistance": 2062,
+      "scrollEventCount": 38,
+      "scrollVelocity": 1470.7560627674752,
+      "scrollBurstiness": 1,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 60
+  },
+  {
+    "timestamp": 1767649912453,
+    "features": {
+      "totalScrollDistance": 911,
+      "scrollEventCount": 17,
+      "scrollVelocity": 3374.074074074074,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 40
+  },
+  {
+    "timestamp": 1767649914452,
+    "features": {
+      "totalScrollDistance": 1208,
+      "scrollEventCount": 18,
+      "scrollVelocity": 4223.7762237762245,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 326.9886180566535,
+      "avgMouseSpeed": 58.038448359363414,
+      "fastJitterCount": 6,
+      "idleMouseTime": 5488
+    },
+    "attention_score": 40
+  },
+  {
+    "timestamp": 1767649916452,
+    "features": {
+      "totalScrollDistance": 649,
+      "scrollEventCount": 17,
+      "scrollVelocity": 2403.7037037037035,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 40
+  },
+  {
+    "timestamp": 1767649918452,
+    "features": {
+      "totalScrollDistance": 1579,
+      "scrollEventCount": 30,
+      "scrollVelocity": 823.6828377673448,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767649920452,
+    "features": {
+      "totalScrollDistance": 1067,
+      "scrollEventCount": 19,
+      "scrollVelocity": 640.4561824729892,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649922452,
+    "features": {
+      "totalScrollDistance": 1203,
+      "scrollEventCount": 76,
+      "scrollVelocity": 766.7304015296368,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649924453,
+    "features": {
+      "totalScrollDistance": 124,
+      "scrollEventCount": 30,
+      "scrollVelocity": 239.84526112185685,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 216.0009200634049,
+      "avgMouseSpeed": 22.268136089010817,
+      "fastJitterCount": 6,
+      "idleMouseTime": 9483
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649926453,
+    "features": {
+      "totalScrollDistance": 1072.5,
+      "scrollEventCount": 47,
+      "scrollVelocity": 818.7022900763359,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767649928453,
+    "features": {
+      "totalScrollDistance": 1392,
+      "scrollEventCount": 42,
+      "scrollVelocity": 1770.9923664122136,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 40
+  },
+  {
+    "timestamp": 1767649930452,
+    "features": {
+      "totalScrollDistance": 1907,
+      "scrollEventCount": 47,
+      "scrollVelocity": 1243.966079582518,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767649932453,
+    "features": {
+      "totalScrollDistance": 3296.5,
+      "scrollEventCount": 64,
+      "scrollVelocity": 1662.38023197176,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 20
+  },
+  {
+    "timestamp": 1767649934453,
+    "features": {
+      "totalScrollDistance": 3631.5,
+      "scrollEventCount": 68,
+      "scrollVelocity": 1846.2125063548551,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 20
+  },
+  {
+    "timestamp": 1767649936453,
+    "features": {
+      "totalScrollDistance": 2031,
+      "scrollEventCount": 33,
+      "scrollVelocity": 1641.8755052546483,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 20
+  },
+  {
+    "timestamp": 1767649938452,
+    "features": {
+      "totalScrollDistance": 2750,
+      "scrollEventCount": 57,
+      "scrollVelocity": 1487.2904272579774,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 60
+  },
+  {
+    "timestamp": 1767649940453,
+    "features": {
+      "totalScrollDistance": 3043.5,
+      "scrollEventCount": 90,
+      "scrollVelocity": 1922.6152874289326,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 20
+  },
+  {
+    "timestamp": 1767649942453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649944454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649946453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649948453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649950454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649952453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649954453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649956453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649958453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649960453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649962454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649964453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649966453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649968453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649970453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649972453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649974453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649976453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649978453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649980453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649982453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649984453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649986453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649988453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649990453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649992453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649994453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649996453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767649998454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650000453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650002453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650004453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650006454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650008454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650010454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650012453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650014453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650016454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650018453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650020454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650022453,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650024454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650026454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650028454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650030454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650032454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650034454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650036454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650038454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650040454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650042454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650044454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650046454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650048454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650050454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650052454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650054454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650056452,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650058455,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650060454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650062454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650064454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650066454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650068454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650070453,
+    "features": {
+      "totalScrollDistance": 1306,
+      "scrollEventCount": 55,
+      "scrollVelocity": 1462.4860022396417,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767650072454,
+    "features": {
+      "totalScrollDistance": 12,
+      "scrollEventCount": 10,
+      "scrollVelocity": 72.28915662650601,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650074454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650076454,
+    "features": {
+      "totalScrollDistance": 0,
+      "scrollEventCount": 0,
+      "scrollVelocity": 0,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650078454,
+    "features": {
+      "totalScrollDistance": 87,
+      "scrollEventCount": 14,
+      "scrollVelocity": 402.77777777777777,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650080453,
+    "features": {
+      "totalScrollDistance": 1554.5,
+      "scrollEventCount": 46,
+      "scrollVelocity": 2069.906790945406,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 40
+  },
+  {
+    "timestamp": 1767650082453,
+    "features": {
+      "totalScrollDistance": 1046,
+      "scrollEventCount": 89,
+      "scrollVelocity": 527.4836106908724,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650084453,
+    "features": {
+      "totalScrollDistance": 1151.5,
+      "scrollEventCount": 30,
+      "scrollVelocity": 580.6858295511851,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 39.75176745901832,
+      "avgMouseSpeed": 0.2478815176472464,
+      "fastJitterCount": 1,
+      "idleMouseTime": 160329
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650086453,
+    "features": {
+      "totalScrollDistance": 1446,
+      "scrollEventCount": 109,
+      "scrollVelocity": 729.198184568835,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 12.486832980505138,
+      "avgMouseSpeed": 6.403504092566737,
+      "fastJitterCount": 0,
+      "idleMouseTime": 1926
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650088453,
+    "features": {
+      "totalScrollDistance": 1726,
+      "scrollEventCount": 103,
+      "scrollVelocity": 870.398386283409,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 23.28461606164062,
+      "avgMouseSpeed": 31.766188351487884,
+      "fastJitterCount": 0,
+      "idleMouseTime": 700
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767650090453,
+    "features": {
+      "totalScrollDistance": 1017.5,
+      "scrollEventCount": 108,
+      "scrollVelocity": 522.0625962031811,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 100
+  },
+  {
+    "timestamp": 1767650092453,
+    "features": {
+      "totalScrollDistance": 1560.5,
+      "scrollEventCount": 98,
+      "scrollVelocity": 891.7142857142857,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 80
+  },
+  {
+    "timestamp": 1767650094453,
+    "features": {
+      "totalScrollDistance": 2652,
+      "scrollEventCount": 111,
+      "scrollVelocity": 1337.3676248108925,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 2,
+      "avgMouseSpeed": 0.27948574622694244,
+      "fastJitterCount": 0,
+      "idleMouseTime": 7156
+    },
+    "attention_score": 60
+  },
+  {
+    "timestamp": 1767650096454,
+    "features": {
+      "totalScrollDistance": 3097.5,
+      "scrollEventCount": 92,
+      "scrollVelocity": 1561.2399193548388,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 11.198039027185569,
+      "avgMouseSpeed": 15.381921740639518,
+      "fastJitterCount": 0,
+      "idleMouseTime": 711
+    },
+    "attention_score": 20
+  },
+  {
+    "timestamp": 1767650098453,
+    "features": {
+      "totalScrollDistance": 2095,
+      "scrollEventCount": 100,
+      "scrollVelocity": 1123.9270386266094,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 60
+  },
+  {
+    "timestamp": 1767650100453,
+    "features": {
+      "totalScrollDistance": 2048.5,
+      "scrollEventCount": 69,
+      "scrollVelocity": 1738.9643463497455,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 2,
+      "avgMouseSpeed": 0.43187216583891164,
+      "fastJitterCount": 0,
+      "idleMouseTime": 4631
+    },
+    "attention_score": 20
+  },
+  {
+    "timestamp": 1767650102453,
+    "features": {
+      "totalScrollDistance": 2129,
+      "scrollEventCount": 79,
+      "scrollVelocity": 1520.7142857142858,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 4,
+      "avgMouseSpeed": 2.2197558268590454,
+      "fastJitterCount": 0,
+      "idleMouseTime": 1790
+    },
+    "attention_score": 20
+  },
+  {
+    "timestamp": 1767650104453,
+    "features": {
+      "totalScrollDistance": 1844.5,
+      "scrollEventCount": 59,
+      "scrollVelocity": 1701.5682656826566,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 0,
+      "avgMouseSpeed": 0,
+      "fastJitterCount": 0,
+      "idleMouseTime": 0
+    },
+    "attention_score": 40
+  },
+  {
+    "timestamp": 1767650106453,
+    "features": {
+      "totalScrollDistance": 1088,
+      "scrollEventCount": 81,
+      "scrollVelocity": 741.6496250852078,
+      "scrollBurstiness": 0,
+      "totalMouseDistance": 1033.0501809212667,
+      "avgMouseSpeed": 191.30558905949383,
+      "fastJitterCount": 10,
+      "idleMouseTime": 4933
+    },
+    "attention_score": 100
+  }
+]
